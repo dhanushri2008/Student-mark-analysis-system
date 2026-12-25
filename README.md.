@@ -1,0 +1,55 @@
+Student Marks Analysis System
+
+Project Description
+
+The Student Marks Analysis System is a mini-project developed using the C programming language. It helps manage and analyse students' marks in five subjects.
+The program calculates the total marks, average and grade of each student. It also allows users to search for a student using their roll number and analyse the class performance by identifying the highest and lowest averages.
+
+Features
+
+- Accepts details of up to 50 students.
+- Stores student roll numbers and names.
+- Accepts marks in five subjects.
+- Validates marks between 0 and 100.
+- Calculates total and average marks.
+- Assigns grades based on average marks.
+- Displays all student results.
+- Searches students using roll numbers.
+- Finds the highest and lowest class averages.
+
+Technologies Used
+
+- Programming Language: C
+- Compiler: GCC
+- Concepts: Arrays, Functions, Loops, Strings and Decision-Making Statements.
+
+How to Compile
+
+Open a terminal in the folder containing the source code and enter:
+gcc student_marks.c -o student_marks
+
+How to Run
+
+Windows:
+student_marks.exe
+
+Linux / macOS:
+./student_marks
+
+Grade Criteria:
+Average Marks| Grade
+90–100| A+
+80–89| A
+70–79| B
+60–69| C
+50–59| D
+Below 50| F
+
+Team Members
+1. Dhanushri.R
+2. Arthi.P
+3. Anishka.B
+
+Conclusion
+
+This project helps simplify student marks management and class performance analysis. It also provides practical experience in C programming concepts such as arrays, functions, loops and conditional statements.
